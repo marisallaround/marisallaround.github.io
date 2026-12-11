@@ -1,0 +1,358 @@
+{
+ "updated": "2026-12-10",
+ "source": "LinkedIn analytics",
+ "overall": {
+  "t": "my LinkedIn, last 365 days",
+  "k": [
+   [
+    "impressions",
+    189835
+   ],
+   [
+    "members reached",
+    113301
+   ],
+   [
+    "from outside my network",
+    "92%"
+   ],
+   [
+    "engagements",
+    1331
+   ],
+   [
+    "saves",
+    95
+   ],
+   [
+    "followers",
+    346
+   ]
+  ],
+  "r": [
+   {
+    "l": "SKIMS putting model sizes next to the dress",
+    "v": 84086,
+    "m": "Most online fashion pages show you a model"
+   },
+   {
+    "l": "beauty brands marketed like food",
+    "v": 33195,
+    "m": "I’ve noticed something interesting recently"
+   },
+   {
+    "l": "Hamilton’s Ferrari F40 arrival at Monza",
+    "v": 16593,
+    "m": "I genuinely thought Lewis Hamilton arriving at Monza"
+   }
+  ],
+  "n": "My top three posts by impressions. Bars use a square-root scale so smaller posts stay visible."
+ },
+ "f1": {
+  "t": "the F1 numbers",
+  "k": [
+   [
+    "impressions",
+    "sum"
+   ],
+   [
+    "top post",
+    "max"
+   ],
+   [
+    "carousel members reached",
+    575
+   ],
+   [
+    "carousel saves",
+    4
+   ]
+  ],
+  "r": [
+   {
+    "l": "Hamilton’s F40 arrival at Monza",
+    "v": 16593,
+    "m": "I genuinely thought Lewis Hamilton arriving at Monza"
+   },
+   {
+    "l": "Does a racecar need skincare? (carousel)",
+    "v": 848,
+    "urn": "7478812850619252737"
+   },
+   {
+    "l": "The LEGO celebrity race, Las Vegas",
+    "v": 125,
+    "m": "“Drivers’ parade” but make it the celebrities’ parade"
+   },
+   {
+    "l": "WHOOP × F1",
+    "v": 103,
+    "m": "Why would we care about the health details of Formula 1"
+   },
+   {
+    "l": "Why the same race means everything",
+    "v": 101,
+    "m": "Why does the same F1 race mean everything"
+   },
+   {
+    "l": "Ferrari × Shell",
+    "v": 98,
+    "m": "What does a legacy partnership look like"
+   },
+   {
+    "l": "Should F1 teams stop inviting influencers?",
+    "v": 88,
+    "m": "Should F1 teams stop inviting influencers"
+   },
+   {
+    "l": "Aston Martin × Padeltek",
+    "v": 88,
+    "m": "Sometimes the most interesting crossover between sports"
+   },
+   {
+    "l": "Disney × F1 ACADEMY",
+    "v": 82,
+    "m": "I’ve been looking at the Disney x F1 ACADEMY"
+   },
+   {
+    "l": "The season launch in Milan",
+    "v": 73,
+    "m": "The F1 season has just finished"
+   },
+   {
+    "l": "Nike × F1",
+    "v": 60,
+    "m": "Formula 1 x Nike. But why is everyone so excited"
+   }
+  ],
+  "n": "Impressions per post. Bars use a square-root scale so smaller posts stay visible."
+ },
+ "beauty": {
+  "t": "beauty & consumer posts",
+  "k": [
+   [
+    "impressions",
+    "sum"
+   ],
+   [
+    "top post",
+    "max"
+   ],
+   [
+    "engagements, top two posts",
+    702
+   ]
+  ],
+  "r": [
+   {
+    "l": "SKIMS putting model sizes next to the dress",
+    "v": 84086,
+    "m": "Most online fashion pages show you a model"
+   },
+   {
+    "l": "beauty brands marketed like food",
+    "v": 33195,
+    "m": "I’ve noticed something interesting recently"
+   },
+   {
+    "l": "Scrub Daddy standing out on the shelf",
+    "v": 327,
+    "m": "We eat with our eyes first"
+   },
+   {
+    "l": "Rhode’s birthday PR package",
+    "v": 100,
+    "m": "The most talked-about part of Rhode’s birthday"
+   },
+   {
+    "l": "the SKIMS advent calendar backlash",
+    "v": 68,
+    "m": "I can understand why the SKIMS Advent Calendar"
+   },
+   {
+    "l": "SKIMS’ second advent calendar",
+    "v": 23,
+    "m": "Remember when I posted about SKIMS"
+   }
+  ],
+  "n": "Related posts. The haircare carousel’s own numbers aren’t in here yet. Square-root bars."
+ },
+ "food": {
+  "t": "the post that took off",
+  "k": [
+   [
+    "impressions, top post",
+    "max"
+   ],
+   [
+    "engagements on it",
+    491
+   ],
+   [
+    "posts",
+    "count"
+   ]
+  ],
+  "r": [
+   {
+    "l": "beauty brands marketed like food",
+    "v": 33195,
+    "m": "I’ve noticed something interesting recently"
+   },
+   {
+    "l": "Scrub Daddy: we eat with our eyes first",
+    "v": 327,
+    "m": "We eat with our eyes first"
+   },
+   {
+    "l": "Rhode’s birthday PR package",
+    "v": 100,
+    "m": "The most talked-about part of Rhode’s birthday"
+   }
+  ],
+  "n": "The beauty-as-food post was one of my first to take off. Related sensory and beauty posts below it. Square-root bars."
+ },
+ "kfc": {
+  "t": "campaigns, PR & activations",
+  "k": [
+   [
+    "impressions",
+    "sum"
+   ],
+   [
+    "top post",
+    "max"
+   ],
+   [
+    "posts",
+    "count"
+   ]
+  ],
+  "r": [
+   {
+    "l": "GTA VI takes over Selfridges",
+    "v": 487,
+    "m": "A few months ago, I said London always eats"
+   },
+   {
+    "l": "GTA VI’s $150m launch campaign",
+    "v": 111,
+    "m": "Imagine walking into work and being handed the brief"
+   },
+   {
+    "l": "Bristol’s brand activations",
+    "v": 100,
+    "m": "Marketing doesn’t show up in every city"
+   },
+   {
+    "l": "Christmas in London",
+    "v": 76,
+    "m": "Is Christmas mostly marketing"
+   },
+   {
+    "l": "magazines beyond the page",
+    "v": 53,
+    "m": "Have you ever thought about how magazines"
+   }
+  ],
+  "n": "Related posts. The KFC carousel’s own numbers aren’t in here yet."
+ },
+ "maestra": {
+  "t": "analytics",
+  "k": [
+   [
+    "impressions",
+    "sum"
+   ],
+   [
+    "reactions",
+    4
+   ],
+   [
+    "reposts",
+    1
+   ],
+   [
+    "posts",
+    "count"
+   ]
+  ],
+  "r": [
+   {
+    "l": "Could an outage stop your team?",
+    "v": 94,
+    "m": "Almost four months into my internship at MaestraTech"
+   },
+   {
+    "l": "Inbox Wrapped",
+    "v": 71,
+    "urn": "7534199400852811776"
+   },
+   {
+    "l": "Can a brand be too consistent?",
+    "v": 58,
+    "m": "Can a brand be too consistent"
+   }
+  ],
+  "n": "From my own LinkedIn posts. MaestraTech’s company-page analytics aren’t included."
+ },
+ "cards": {
+  "c-streetfighter": {
+   "v": 341,
+   "urn": "7477383028042969088"
+  },
+  "c-puma": {
+   "v": 1849,
+   "urn": "7477757114623442944"
+  },
+  "c-pitbull": {
+   "v": 264,
+   "urn": "7482415777544052737"
+  },
+  "c-worldcup": {
+   "v": 164,
+   "urn": "7476656388572839936"
+  },
+  "c-influencers": {
+   "v": 2008,
+   "urn": "7483195689389338625"
+  },
+  "c-footballers": {
+   "v": 183,
+   "urn": "7483558241520562176"
+  },
+  "c-lunelle": {
+   "v": 277,
+   "urn": "7498713405717954560"
+  }
+ },
+ "social": {
+  "linkedin": {
+   "handle": "Maria Castillo",
+   "url": "https://www.linkedin.com/in/maria-castillo-456257390",
+   "followers": 346,
+   "reach": 189835,
+   "reach_label": "impressions, last 365 days",
+   "eng": 1331,
+   "eng_label": "engagements, last 365 days"
+  },
+  "instagram": {
+   "handle": "",
+   "url": "",
+   "followers": null,
+   "reach": null,
+   "reach_label": "views, last 30 days",
+   "eng": null,
+   "eng_label": "interactions, last 30 days"
+  },
+  "tiktok": {
+   "handle": "",
+   "url": "",
+   "followers": null,
+   "reach": null,
+   "reach_label": "views, last 30 days",
+   "eng": null,
+   "eng_label": "likes, all time"
+  }
+ }
+}
